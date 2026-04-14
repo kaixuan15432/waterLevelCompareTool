@@ -1,0 +1,6 @@
+.DS_Store
+*.pyc
+__pycache__/
+comparison_plots/
+comparison_plots_irma/
+*.jpg
